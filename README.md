@@ -6,3 +6,4 @@
 - I also completed a Blockchian course individual project on my own.
 - My Final Year Project is about computer vision Models - Open-Vocabulary Object Detection.
 - I have three internships mainly on embodied agents and computer vision: UBTech, Midea AI Research Center, Breton Technology. 
+- my email: mp4658@columbia.edu
